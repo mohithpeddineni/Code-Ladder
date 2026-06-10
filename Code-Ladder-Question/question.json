@@ -1,0 +1,658 @@
+[
+    {
+        "question" : "What does the following declaration indicate? int x: 8;",
+        "a": "x stores a value of 8",
+        "b": "x is an 8 bit integer",
+        "c": "Both A & B",
+        "d": "None of the above",
+        "answer": "b"
+    },
+    {
+        "question" : "If p is an integer pointer with a value 1000, then what will the value of p + 5 be?",
+        "a": "1020",
+        "b": "1005",
+        "c": "1004",
+        "d": "1010",
+        "answer": "a"
+    },
+    {
+        "question" : "Which of the following is not a storage class specifier in C?",
+        "a": "Volatile",
+        "b": "extern",
+        "c": "typdef",
+        "d": "static",
+        "answer": "a"
+    },
+    {
+        "question" : "Which of the following should be used to free memory from a pointer allocated using the “new” operator?",
+        "a": "free()",
+        "b": "delete",
+        "c": "realloc()",
+        "d": "None of the above.",
+        "answer": "b"
+    },
+    {
+        "question" : "Which of the following is not true about structs in C?",
+        "a": "cannot have static members inside the struct body",
+        "b": "constructors are not allowed inside of struct",
+        "c": "Functions are allowed inside struct",
+        "d": "No Data hiding",
+        "answer": "c"
+    },
+    {
+        "question" : "What is the return type of the fopen() function in C?",
+        "a": "Pointer to a FILE object",
+        "b": "Pointer to a integer object",
+        "c": "An Integer",
+        "d": "A value",
+        "answer": "a"
+    },
+    {
+        "question" : "The symbol :> may be(in certain circumstances) taken as an equivalent of:",
+        "a": "a tilde",
+        "b": "a parenthesis",
+        "c": "a bracket",
+        "d": "a hash",
+        "answer": "c"
+    },
+    {
+        "question" : "A variable function is a function which:",
+        "a": "changes its name during program execution",
+        "b": "accepts more than one invocation at a time",
+        "c": "changes its address during program execution",
+        "d": "accepts varying number of arguments",
+        "answer": "d"
+    },
+    {
+        "question" : "The symbol ??' may be (in certain circumstances) taken as an equivalent of:",
+        "a": "a hash",
+        "b": "a tilde",
+        "c": "a caret",
+        "d": "a parenthesis",
+        "answer": "c"
+    },
+    {
+        "question" : "Which of the following strings is a correct floating-point number (in the “C” language sense)?",
+        "a": "3.1415F92",
+        "b": "3.1415M92",
+        "c": "3.1415E92",
+        "d": "3.1415X92",
+        "answer": "c"
+    },
+    {
+        "question" : "What is the value of the following integer literal ? - 0x12",
+        "a": "the litertal is invalid",
+        "b": "10",
+        "c": "18",
+        "d": "12",
+        "answer": "d"
+    },
+    {
+        "question" : "Which of the following declarations is valid?",
+        "a": "int float;",
+        "b": "int int;",
+        "c": "int longint;",
+        "d": "int long",
+        "answer": "c"
+    },
+    {
+        "question" : "The memory block allocated by malloc() function:",
+        "a": "is filled with zeros",
+        "b": "is filled with 0xFF",
+        "c": "is filled with 0xdeadbeef",
+        "d": "is filled with random values",
+        "answer": "d"
+    },
+    {
+        "question" : "The shortest part of a double value is:",
+        "a": "exponent",
+        "b": "sign",
+        "c": "significand",
+        "d": "all parts have equal sizes",
+        "answer": "b"
+    },
+    {
+        "question" : "A macro named va_arg, comes from:",
+        "a": "<vargs.h>",
+        "b": "<stdarg.h>",
+        "c": "<varg.h>",
+        "d": "<args.h>",
+        "answer": "b"
+    },
+    {
+        "question" : "Who is the founder of C language?",
+        "a": "Dennis Ritchie",
+        "b": "John M.Kalvyan",
+        "c": "Kelvin John",
+        "d": "Dennis Richard",
+        "answer": "a"
+    },
+    {
+        "question" : "A NULL pointer -",
+        "a": "points to the int value 0",
+        "b": "points to the string NULL",
+        "c": "points to no address",
+        "d": "none of the above",
+        "answer": "c"
+    },
+    {
+        "question" : "A static memory is implemented using:",
+        "a": "stack",
+        "b": "queue",
+        "c": "linked list",
+        "d": "deque",
+        "answer": "a"
+    },
+    {
+        "question" : "Which of the following highly uses the concept of an array?",
+        "a": "Binary Search tree",
+        "b": "Caching",
+        "c": "Spatial locality",
+        "d": "Scheduling of Processes",
+        "answer": "c"
+    },
+    {
+        "question" : "Which of the following is the disadvantage of the array?",
+        "a": "Stack and Queue data structures cant be implemented through an array",
+        "b": "Index of the first element in an array can be negative",
+        "c": "Wastage of memory if the elements inserted in an array are lesser than the allocated size",
+        "d": "Elements can be accessed sequentially",
+        "answer": "c"
+    },
+    {
+        "question" : "The process of inserting an element in the stack is:",
+        "a": "insert",
+        "b": "add",
+        "c": "push",
+        "d": "all the above",
+        "answer": "c"
+    },
+    {
+        "question" : "Which one of the following is NOT the application of the stack data structure",
+        "a": "String reversal",
+        "b": "Backtracking",
+        "c": "Recursion",
+        "d": "Asynchronous data transfer",
+        "answer": "d"
+    },
+    {
+        "question" : "Which data structure is required to convert the infix to prefix notation?",
+        "a": "Stack",
+        "b": "Linked list",
+        "c": "Queue",
+        "d": "Binary tree",
+        "answer": "a"
+    },
+    {
+        "question" : "Which of the following is the infix expression?",
+        "a": "A+B*C",
+        "b": "+A*BC",
+        "c": "ABC+*",
+        "d": "None of the above",
+        "answer": "a"
+    },
+    {
+        "question" : "The minimum number of stacks required to implement a stack is:",
+        "a": "1",
+        "b": "3",
+        "c": "2",
+        "d": "5",
+        "answer": "c"
+    },
+    {
+        "question" : "Which node is considered the top of the stack if it is implemented using linked list?",
+        "a": "First node",
+        "b": "Last node",
+        "c": "Second node",
+        "d": "None of the above",
+        "answer": "a"
+    },
+    {
+        "question" : "What is another name for the circular queue?",
+        "a": "Square buffer",
+        "b": "Rectangle buffer",
+        "c": "Ring buffer",
+        "d": "None of the above",
+        "answer": "c"
+    },
+    {
+        "question" : "Which one of the following is not the type of the Queue?",
+        "a": "Linear Queue",
+        "b": "Circular Queue",
+        "c": "Double ended Queue",
+        "d": "Single ended Queue",
+        "answer": "d"
+    },
+    {
+        "question" : "The time complexity of enqueue operation in Queue is:",
+        "a": "O(1)",
+        "b": "O(n)",
+        "c": "O(logn)",
+        "d": "O(nlogn)",
+        "answer": "a"
+    },
+    {
+        "question" : "Time complexity of Merge sort is:",
+        "a": "O(n^2)",
+        "b": "O(n^3)",
+        "c": "O(nlogn)",
+        "d": "n",
+        "answer": "c"
+    },
+    {
+        "question" : "Which of the following is the time complexity to search an element in the linked list?",
+        "a": "O(1)",
+        "b": "O(n)",
+        "c": "O(logn)",
+        "d": "O(nlogn)",
+        "answer": "b"
+    },
+    {
+        "question" : "Which of the following options is not true about the Binary Search tree?",
+        "a": "The value of the left child should be less than the root node",
+        "b": "The value of the right child should be greater than the root node",
+        "c": "The left and right sub trees should also be a binary search tree",
+        "d": "None of the above",
+        "answer": "d"
+    },
+    {
+        "question" : "AVL tree is:",
+        "a": "A tree which is binary search tree and height balanced tree",
+        "b": "A tree which is a binary search tree but unbalanced tree",
+        "c": "A tree with utmost two children",
+        "d": "A tree with utmost three children",
+        "answer": "a"
+    },
+    {
+        "question" : "What is the output if we print a++ value?",
+        "a": "The current value of a+1",
+        "b": "The current value of a",
+        "c": "Error message",
+        "d": "Garbage",
+        "answer": "a"
+    },
+    {
+        "question" : "In the C language, the constant is defined:",
+        "a": "Before main",
+        "b": "After main",
+        "c": "Anywhere, but starting on a new line",
+        "d": "None of the above",
+        "answer": "c"
+    },
+    {
+        "question" : "Directives are translated by the:",
+        "a": "Pre-processor",
+        "b": "Compiler",
+        "c": "Linker",
+        "d": "Editor",
+        "answer": "a"
+    },
+    {
+        "question" : "Which of the following statement is not true?",
+        "a": "A pointer to an int and a pointer to a double are of the same size",
+        "b": "A pointer must point to a data item on the heap (free store)",
+        "c": "A pointer can be reassigned to point to another data item",
+        "d": "A pointer can point to an array",
+        "answer": "b"
+    },
+    {
+        "question" : "Select the correct form of declaration for ptr, where ptr is a pointer to pointer to void:",
+        "a": "void **ptr;",
+        "b": "void *ptr;",
+        "c": "the declaration is invalid and cannot be coded in C",
+        "d": "void ptr;",
+        "answer": "a"
+    },
+    {
+        "question" : " Which of the following is the correct way of making comments in C ?",
+        "a": "/* my comment */",
+        "b": "<!-- my comment -->",
+        "c": "# my comment #",
+        "d": "*/ my comment /*",
+        "answer": "a"
+    },
+    {
+        "question" : " For binary files, a _____ must be appended to the mode string.",
+        "a": "01",
+        "b": "binary",
+        "c": "b",
+        "d": " None of the above",
+        "answer": "c"
+    },
+    {
+        "question" : " Which of the following is not a valid variable name declaration ?",
+        "a": "int _3a;",
+        "b": " int 3_a;",
+        "c": "int a_3;",
+        "d": " int _a3;",
+        "answer": "b"
+    },
+    {
+        "question" : " Which data type can be stored in register ?",
+        "a": "int",
+        "b": " float",
+        "c": "long",
+        "d": " All of the above",
+        "answer": "d"
+    },
+    {
+        "question" : "  Which of the following is a storage specifier ?",
+        "a": "auto",
+        "b": " volatile",
+        "c": "enum",
+        "d": " union",
+        "answer": "a"
+    },
+    {
+        "question" : "  Which is correct with respect to size of the datatypes ?",
+        "a": "int > char > float",
+        "b": " char < int < double",
+        "c": "double > char > int",
+        "d": "char > int > float",
+        "answer": "b"
+    },
+    {
+        "question" : "The enum types are processed by",
+        "a": "Assembler",
+        "b": "Compiler",
+        "c": "Preprocessor",
+        "d": "Linker",
+        "answer": "b"
+    },
+    {
+            "question" : "What are the correct intermediate steps of the following data set when it is being sorted with the Insertion sort? 15,20,10,18",
+            "a": "15,20,10,18 -- 10,15,20,18 -- 10,15,18,20 -- 10,15,18,20",
+            "b": "15,18,10,20 -- 10,18,15,20 -- 10,15,18,20 -- 10,15,18,20",
+            "c": "15,10,20,18 -- 15,10,18,20 -- 10,15,18,20",
+            "d": "10, 20,15,18 -- 10,15,20,18 -- 10,15,18,20 ",
+            "answer": "a"
+        },
+        {
+            "question" : "Write the postfix notation of A + B * C / D",
+            "a": "A+B*C/D",
+            "b": "ABC*D/+",
+            "c": "AB*/CD+",
+            "d": "ABCD+*/",
+            "answer": "b"
+        },
+        {
+            "question" : "Write the prefix notation of A + B * C / D",
+            "a": "+/*BCDA",
+            "b": "ABCD+*/",
+            "c": "+/*DCBA",
+            "d": "/*+ABCD ",
+            "answer": "a"
+        },
+        {
+            "question" : "Find the value of the postfix expression :- ABCD ^*-  (IF A = 150, B=10, C=2 D=3)",
+            "a": "90",
+            "b": "80",
+            "c": "70",
+            "d": "60",
+            "answer": "c"
+        },
+        {
+            "question" : "The preorder traversal sequence of a binary search tree is 30, 20, 10, 15, 25, 23, 39, 35, 42. Which one of the following is the postorder traversal sequence of the same tree?",
+            "a": "10, 20, 15, 23, 25, 35, 42, 39, 30",
+            "b": "15, 10, 25, 23, 20, 42, 35, 39, 30",
+            "c": "15, 20, 10, 23, 25, 42, 35, 39, 30",
+            "d": "15, 10, 23, 25, 20, 35, 42, 39, 30 ",
+            "answer": "d"
+        },
+        {
+            "question" : "Construct a binary tree by using inorder and preorder sequences given below.Inorder:  D,B,H,E,I,A,F,C,G Preorder:  A,B,D,E,H,I,C,F,G Find the postorder traversal",
+            "a": "D,H,E,I,B,F,G,C,A",
+            "b": "A,C,G,F,B,I,E,H,D",
+            "c": "D,H,I,E, B,F,G,C ,A",
+            "d": "D,H,I,E,G,F,B,C,A ",
+            "answer": "c"
+        },
+        {
+            "question" : "AVL tree of height 4 contains ……………. minimum possible number of nodes",
+            "a": "10",
+            "b": "11",
+            "c": "12",
+            "d": "13",
+            "answer": "c"
+        },
+        {
+            "question" : "A full binary tree with 6 non-leaf nodes contains a maximum of",
+            "a": "14",
+            "b": "11",
+            "c": "12",
+            "d": "13",
+            "answer": "d"
+        },
+        {
+            "question" : "When you construct a BST with the preorder traversal of a binary search tree 10, 4, 3, 5, 11, 12,21,36, then which of the following are leaf nodes?",
+            "a": "5,3,4",
+            "b": "3,5,12",
+            "c": "3,5,36",
+            "d": "5,3,12",
+            "answer": "c"
+        },
+        {
+            "question" : "What is the value of result after executing the following statement? result = 6 + 4 * 5 / 2",
+            "a": "16",
+            "b": "25",
+            "c": "22",
+            "d": "60",
+            "answer": "a"
+        },
+        {
+            "question" : "A placeholder begins with the symbol _____.",
+            "a": "&",
+            "b": "%",
+            "c": ";",
+            "d": "*",
+            "answer": "b"
+        },
+        {
+            "question" : "What will be the output of the program ?   int main() {     inti=3, *j, k;     j = &i;     printf(%d\n, i**j*i+*j);     return0; }",
+            "a": "30",
+            "b": "27",
+            "c": "24",
+            "d": "21",
+            "answer": "a"
+        },
+        {
+            "question" : "Which of the following function is used to find the first occurrence of a given string in another string?",
+            "a": "Strchr()",
+            "b": "Strcchr()",
+            "c": "Strstr()",
+            "d": "Strset()",
+            "answer": "c"
+        },
+        {
+            "question" : "What would be the equivalent pointer expression for referring the array element a[i][j][k][l]",
+            "a": "*(*(*(*(a+i)+j)+k)+l)",
+            "b": "*((a+i)+j+k+l)",
+            "c": "(((a+i)+j)+k+l)",
+            "d": "((((a+i)+j)+k)+l)",
+            "answer": "a"
+        },
+        {
+            "question" : "If a variable is a pointer to a structure, then which of the following operator is used to access data members of the structure through the pointer variable?",
+            "a": ".",
+            "b": "*",
+            "c": "&",
+            "d": "->",
+            "answer": "d"
+        },
+     {
+            "question" : "Trace the output. int main() {     char str[] = basic;     char *s = str;     printf(%s , s++ +3);     printf(%s,s);     return 0; }",
+            "a": "C c",
+            "b": "C basic",
+            "c": "Asic sic",
+            "d": "lc asic",
+            "answer": "d"
+        },
+    {
+            "question" : "Which of the following operation is illegal in structures?",
+            "a": "Typecasting of structure",
+            "b": "Pointer to a variable of the same structure",
+            "c": "Dynamic allocation of memory for structure",
+            "d": "All of the mentioned",
+            "answer": "a"
+        },
+    {
+            "question" : "The size of a union is determined by the size of the __________",
+            "a": "First member in the union",
+            "b": "Last member in the union",
+            "c": " Sum of the sizes of all members",
+            "d": "Biggest member in the union",
+            "answer": "d"
+        },
+    {
+            "question" : " In C, when getc() function returns EOF?",
+            "a": "Never Returns",
+            "b": "End of files is reached",
+            "c": "When getc() fails to read a character",
+            "d": "Both B and C",
+            "answer": "d"
+        },
+    {
+            "question" : " fopen() function will not opens ______",
+            "a": "bin files",
+            "b": "txt files",
+            "c": "c files",
+            "d": "None of the above",
+            "answer": "d"
+        },
+    {
+            "question" : " File Pointer is a",
+            "a": "Buffer pointer",
+            "b": "Stream pointer",
+            "c": "a pointer to file datatype",
+            "d": "All the above",
+            "answer": "a"
+        },
+    {
+        "question" : "We cannot use the keyword ‘break’ simply within:",
+        "a": "while",
+        "b": "for",
+        "c": "if-else",
+        "d": "do-while",
+        "answer": "c"
+    },
+    
+    {
+        "question" : "Out of the following operations, which one is not possible in the case of a register variable?",
+        "a": "Global declaration of the register variable",
+        "b": "Copying the value from the memory variable",
+        "c": "Reading any value into the register variable",
+        "d": "All of the above",
+        "answer": "d"
+    },
+    
+    {
+        "question" : "Which of these properties of #define is false?",
+        "a": "These always obey the scope rules",
+        "b": "We can make use of a pointer to #define",
+        "c": "The #define can be externally available",
+        "d": "All of the above",
+        "answer": "d"
+    },
+    
+    {
+        "question" : "We can achieve the modulus for float by:",
+        "a": "x % y",
+        "b": "modulus(x, y);",
+        "c": "fmod(x, y);",
+        "d": "mod(x, y);",
+        "answer": "c"
+    },
+    
+    {
+        "question" : "____________ is a condition in which the memory is dynamically reserved but isn’t accessible to any program",
+        "a": "Pointer Leak",
+        "b": "Frozen Memory",
+        "c": "Memory Leak",
+        "d": "Dangling Pointer",
+        "answer": "c"
+    },
+    
+    {
+        "question" : "We can test the presence of a loop in a linked list by",
+        "a": "Comparing the node’s address with the address of all the other nodes",
+        "b": "Travelling the list. In case we encounter the NULL, then no loop exists",
+        "c": "Comparing the stored values of a node with the values present in all the other nodes",
+        "d": "All of the above",
+        "answer": "a"
+    },
+    
+    {
+        "question" : "The default executable generation on UNIX for a C program is:",
+        "a": "a.exe",
+        "b": "a",
+        "c": "a.out",
+        "d": "out.a",
+        "answer": "c"
+    },
+    
+    {
+        "question" : "Which library function can convert an unsigned long to a string?",
+        "a": "ltoa",
+        "b": "ultoa",
+        "c": "system()",
+        "d": "Cant be converted",
+        "answer": "b"
+    },
+    
+    {
+        "question" : "Choose the function that is most appropriate for reading in a multi-word string?",
+        "a": "strnset()",
+        "b": "scanf()",
+        "c": "strchr()",
+        "d": "gets()",
+        "answer": "d"
+    },
+    {
+        "question" : "From following which is not the operation of data structure?",
+        "a": "Operations that manipulate data in some way",
+        "b": "Operations that perform a calculation",
+        "c": "Operations that check for syntax errors",
+        "d": "Operations that monitor an object",
+        "answer": "a"
+    },
+    {
+        "question" : "Which of the following data structures can be used to implement queues?",
+        "a": "Stack",
+        "b": "Arrays",
+        "c": "Linked list",
+        "d": "All of the above",
+        "answer": "d"
+    },
+    {
+        "question" : "Which file is generated after pre-processing of a C program?",
+        "a": ".p",
+        "b": ".m",
+        "c": ".i",
+        "d": ".o",
+        "answer": "c"
+    },
+    {
+        "question" : "Which of the following operators can be applied on structure variables?",
+        "a": "Equality comparison ( == )",
+        "b": "Assignment ( = )",
+        "c": "Both of the above",
+        "d": "None of the above",
+        "answer": "b"
+    },
+    {
+        "question" : "The concept of two functions with same name is know as?",
+        "a": "Operator Overloading",
+        "b": "Function Overloading",
+        "c": "Function Overriding",
+        "d": "Function renaming",
+        "answer": "b"
+    },
+    {
+        "question" : "Libray function getch() belongs to which header file?",
+        "a": "stdio.h",
+        "b": "stdlib.h",
+        "c": "math.h",
+        "d": "conio.h",
+        "answer": "d"
+    }
+]
